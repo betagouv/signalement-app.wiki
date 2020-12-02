@@ -52,3 +52,9 @@ Se connecter sur https://observatoire.numerique.gouv.fr/Demarches/2071#statistic
 
 Le reste des données peut-être récupéré directement sur le site https://signalconso.beta.gouv.fr/stats. 
 
+## Point stats de fin de mois
+
+Chaque fin de mois, nous organisons un point stats, préparé et animé par un•e chargé•e de déploiement. 
+Ce point stats se base sur une présentation gg slides alimentée par le tableau de suivi. 
+Toutes les fins de mois donc, le ou la chargé•e de déploiement met à jour le tableau de suivi ainsi que le support gg slides. 
+Ce support est ensuite communiqué aux partenaires. 
